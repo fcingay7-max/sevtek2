@@ -1,0 +1,63 @@
+# Görsel Dosyaları
+
+Bu klasör, web sitesinde kullanılacak görsel dosyalarını içerir.
+
+## Klasör Yapısı
+
+```
+images/
+├── washing-machine.jpg          # Çamaşır makinesi görseli
+├── dishwasher.jpg               # Bulaşık makinesi görseli
+├── refrigerator.jpg             # Buzdolabı görseli
+├── oven.jpg                     # Fırın & ocak görseli
+├── air-conditioner.jpg          # Klima görseli
+├── dryer.jpg                    # Çamaşır kurutma görseli
+├── technician.jpg               # Teknisyen görseli
+├── hero-washing-machine.jpg     # Hero bölümü çamaşır makinesi
+├── hero-dishwasher.jpg          # Hero bölümü bulaşık makinesi
+├── hero-refrigerator.jpg        # Hero bölümü buzdolabı
+├── hero-oven.jpg                # Hero bölümü fırın
+├── service-diagnosis.jpg        # Arıza tespiti servis görseli
+├── service-repair.jpg           # Tamir servis görseli
+├── service-home.jpg             # Evde servis görseli
+├── service-warranty.jpg         # Garanti servis görseli
+└── gallery/
+    ├── service-1.jpg            # Servis galeri görseli 1
+    ├── service-2.jpg            # Servis galeri görseli 2
+    ├── service-3.jpg            # Servis galeri görseli 3
+    ├── appliance-1.jpg          # Beyaz eşya galeri görseli 1
+    ├── appliance-2.jpg          # Beyaz eşya galeri görseli 2
+    ├── appliance-3.jpg          # Beyaz eşya galeri görseli 3
+    └── appliance-4.jpg          # Beyaz eşya galeri görseli 4
+```
+
+## Görsel Önerileri
+
+### Boyutlar
+- **Kategori görselleri**: 400x300px (4:3 oran)
+- **Hero görselleri**: 200x200px (1:1 oran)
+- **Servis görselleri**: 400x300px (4:3 oran)
+- **Teknisyen görseli**: 400x500px (4:5 oran)
+- **Galeri görselleri**: 300x300px (1:1 oran)
+
+### Format
+- **Önerilen format**: JPG (daha küçük dosya boyutu)
+- **Alternatif format**: PNG (şeffaflık gerekiyorsa)
+- **WebP**: Modern tarayıcılar için optimize edilmiş
+
+### Kalite
+- **Dosya boyutu**: Her görsel 100KB altında olmalı
+- **Çözünürlük**: 72 DPI (web için yeterli)
+- **Sıkıştırma**: Orta seviye (kalite/dosya boyutu dengesi)
+
+## Nasıl Eklenir
+
+1. Görselleri yukarıdaki isimlerle `images/` klasörüne kopyalayın
+2. Görseller otomatik olarak web sitesinde görünecektir
+3. Eğer görsel yoksa, placeholder (yer tutucu) görünecektir
+
+## Not
+
+- Görseller yüklenmediğinde otomatik olarak güzel placeholder'lar görünecektir
+- Tüm görseller responsive (mobil uyumlu) olarak tasarlanmıştır
+- Görseller hover efektleri ile etkileşimli hale getirilmiştir
